@@ -3,28 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aqib Walayat - Resume</title>
+    <title>Aqib Walayat - Profile</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
-            max-width: 800px;
+            color: #333;
+            max-width: 900px;
             margin: 0 auto;
             padding: 20px;
-            color: #333;
+            background-color: #f9f9f9;
+        }
+        .profile-container {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+        }
+        header {
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
         }
         h1 {
             color: #2c3e50;
-            border-bottom: 2px solid #3498db;
-            padding-bottom: 10px;
+            margin-bottom: 5px;
         }
-        h2 {
-            color: #3498db;
-            margin-top: 30px;
+        .title {
+            color: #7f8c8d;
+            font-size: 1.2em;
+            margin-bottom: 10px;
         }
-        h3 {
-            color: #2c3e50;
-            margin-top: 20px;
+        .location {
+            color: #7f8c8d;
+            font-style: italic;
         }
         .contact-info {
             display: flex;
@@ -35,149 +47,166 @@
         .contact-item {
             display: flex;
             align-items: center;
+            gap: 5px;
         }
         .section {
             margin-bottom: 25px;
+        }
+        h2 {
+            color: #3498db;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
         }
         .skills-container {
             display: flex;
             flex-wrap: wrap;
             gap: 10px;
-            margin-top: 10px;
+            margin-bottom: 20px;
         }
         .skill {
-            background-color: #f1f1f1;
-            padding: 5px 10px;
-            border-radius: 4px;
+            background-color: #e3f2fd;
+            color: #0277bd;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+        }
+        .certification {
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+            display: inline-block;
         }
         .experience-item, .education-item {
             margin-bottom: 20px;
-            padding-bottom: 15px;
-            border-bottom: 1px solid #eee;
+            padding-left: 20px;
+            border-left: 3px solid #3498db;
+        }
+        .job-title {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .company {
+            color: #7f8c8d;
         }
         .date {
             color: #7f8c8d;
             font-style: italic;
+            margin-bottom: 5px;
         }
-        ul {
-            padding-left: 20px;
-        }
-        .project {
-            margin-bottom: 15px;
-        }
-        .project-title {
-            font-weight: bold;
-        }
-        /* Style for highlighted certifications */
-        .certifications-list {
-            list-style-type: none;
-            padding-left: 0;
-        }
-        .certifications-list li {
-            background-color: #e8f4fd;
-            border-left: 4px solid #3498db;
-            padding: 10px 15px;
+        .job-location {
+            color: #7f8c8d;
+            font-size: 0.9em;
             margin-bottom: 10px;
-            border-radius: 4px;
+        }
+        .degree {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .university {
+            color: #7f8c8d;
+        }
+        .education-date {
+            color: #7f8c8d;
+            font-style: italic;
+        }
+        .open-to {
+            background-color: #fff8e1;
+            color: #ff8f00;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        /* PDF-specific styles */
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            .profile-container {
+                box-shadow: none;
+                border-radius: 0;
+                padding: 0;
+            }
+            .section {
+                page-break-inside: avoid;
+            }
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1>Aqib Walayat</h1>
-        <p>Software & Business Support | Data Analytics & Big Data / AI Enthusiast</p>
-        <p>Islamabad, Pakistan</p>
-        
-        <div class="contact-info">
-            <div class="contact-item">📧 aqibrandhawa013@gmail.com</div>
-            <div class="contact-item">📱 03195668654</div>
-            <div class="contact-item">📍 Zia Masjid Khokher Town, Islamabad</div>
+    <div class="profile-container">
+        <header>
+            <h1>Aqib Walayat</h1>
+            <div class="title">Business Growth Analyst | Digital Marketing & Data Analytics | Software Development | AI & Automation Practitioner</div>
+            <div class="location">Islamabad, Islāmābād, Pakistan</div>
+        </header>
+
+        <section class="contact-info">
+            <div class="contact-item">📍 zia msjid khokher Town islamabad</div>
+            <div class="contact-item">📱 03195668654 (Mobile)</div>
+            <div class="contact-item">✉️ aqibrandhawa013@gmail.com</div>
             <div class="contact-item">💼 <a href="https://www.linkedin.com/in/aqib-walayat-2b9514247" target="_blank">LinkedIn Profile</a></div>
-            <div class="contact-item">🌐 <a href="https://aqib1012.github.io/myportfolio.github.io/" target="_blank">Portfolio / Projects</a></div>
-        </div>
-    </header>
+        </section>
 
-    <section class="section">
-        <h2>Summary</h2>
-        <p>Detail‑oriented Software & Business Support professional with a growing specialization in Data Analytics, Big Data processing, Machine Learning and Deep Learning. Proficient in Python, SQL, data cleaning & preprocessing, exploratory data analysis, and building interactive dashboards with Streamlit. Experienced in software deployment, business support operations, and delivering data-driven insights to enhance decision-making processes. Currently pursuing Big Data & AI certification to further strengthen data engineering and analytics capabilities.</p>
-    </section>
+        <section class="section">
+            <h2>Summary</h2>
+            <p>I am a Business Growth Analyst with hands-on experience in Digital Marketing, Data Analytics, Software Development (Full-Stack & Flutter), and AI & Automation. I help businesses optimize operations, scale efficiently, and make data-driven decisions through technology, automation, and digital strategies.</p>
+            <p>Currently working as a Software & Business Support Associate, I support end-to-end software deployment, client onboarding, training, and post-implementation assistance. I also develop and maintain software tools that empower clients to achieve their business goals more efficiently.</p>
+            <p>I actively use Flutter, Full-Stack technologies (Python, ASP.NET), SQL, and AI tools to implement solutions, and apply AI-assisted insights for marketing, data analysis, and process optimization.</p>
+            <p>With a BS in Information Technology and practical experience across business support, software development, digital marketing, data analytics, and AI, my long-term goal is to become a Business & IT Consultant, helping SMEs grow through technology, automation, and strategic insights.</p>
+        </section>
 
-    <section class="section">
-        <h2>Top Skills</h2>
-        <div class="skills-container">
-            <div class="skill">Data Analytics</div>
-            <div class="skill">Machine Learning</div>
-            <div class="skill">Deep Learning</div>
-            <div class="skill">Big Data Processing</div>
-            <div class="skill">Python</div>
-            <div class="skill">SQL</div>
-            <div class="skill">Data Preprocessing</div>
-            <div class="skill">Exploratory Data Analysis (EDA)</div>
-            <div class="skill">Streamlit</div>
-            <div class="skill">Data Visualization</div>
-            <div class="skill">R (Programming Language)</div>
-            <div class="skill">AI Integration</div>
-            <div class="skill">LangChain</div>
-            <div class="skill">API Integration</div>
-        </div>
-    </section>
+        <section class="section">
+            <h2>Top Skills</h2>
+            <div class="skills-container">
+                <div class="skill">Data Analysis</div>
+                <div class="skill">R (Programming Language)</div>
+                <div class="skill">Data Visualization</div>
+            </div>
+        </section>
 
-    <section class="section">
-        <h2>🏆 Certifications</h2>
-        <ul class="certifications-list">
-            <li>✅ Big Data Analytics</li>
-            <li>✅ Python for Data Science</li>
-            <li>✅ R Essentials</li>
-        </ul>
-    </section>
+        <section class="section">
+            <h2>Certifications</h2>
+            <div class="certification">R Essentials - IBM</div>
+            <div class="certification">Python for Data Science - IBM</div>
+            <div class="certification">Digital Marketing Basics</div>
+            <div class="certification">Big Data Analytics - Essenceware Technologies (NAVTTC)</div>
+        </section>
 
-    <section class="section">
-        <h2>Key Projects</h2>
-        <div class="project">
-            <div class="project-title">PDF Chat Agent</div>
-            <p>RAG-based AI agent for interactive document querying (LangChain, Vector Stores, OpenAI embeddings)</p>
-        </div>
-        <div class="project">
-            <div class="project-title">ODI Cricket Analytics Dashboard</div>
-            <p>Interactive Streamlit application for cricket statistics, featuring data visualization, an AI-powered Q&A system, and automated PDF report generation.</p>
-        </div>
-        <div class="project">
-            <div class="project-title">FBR Digital Invoicing Software</div>
-            <p>Desktop application with a business intelligence dashboard for financial analysis, an AI assistant for queries, and SQL database integration for data management.</p>
-        </div>
-        <div class="project">
-            <div class="project-title">Expense Manager</div>
-            <p>Mobile application for personal finance management, featuring expense tracking, automated report generation, and analytics charts for budget optimization.</p>
-        </div>
-        <div class="project">
-            <div class="project-title">Ridesharing App</div>
-            <p>Mobile application with real-time tracking, fare calculation algorithms, and driver-passenger matching logic.</p>
-        </div>
-    </section>
+        <section class="section">
+            <h2>Experience</h2>
+            <div class="experience-item">
+                <div class="job-title">Software and Business Support Associate</div>
+                <div class="company">Sidekick</div>
+                <div class="date">March 2025 - December 2025 (10 months)</div>
+                <div class="job-location">Islamabad, Islāmābād, Pakistan</div>
+            </div>
+            <div class="experience-item">
+                <div class="job-title">Flutter Developer</div>
+                <div class="company">STEM Wizards Academia</div>
+                <div class="date">February 2024 - August 2024 (7 months)</div>
+                <div class="job-location">121/3 iqbal road, supplt abbottabad kpk pakistan</div>
+            </div>
+        </section>
 
-    <section class="section">
-        <h2>Experience</h2>
-        <div class="experience-item">
-            <h3>Sidekick</h3>
-            <p><strong>Software and Business Support Associate</strong></p>
-            <p class="date">March 2025 - Present</p>
-            <p>Islamabad, Islāmābād, Pakistan</p>
-        </div>
-        <div class="experience-item">
-            <h3>STEM Wizards Academia</h3>
-            <p><strong>Flutter Developer</strong></p>
-            <p class="date">February 2024 - August 2024</p>
-            <p>121/3 Iqbal Road, Supply Abbottabad, KPK Pakistan</p>
-        </div>
-    </section>
+        <section class="section">
+            <h2>Education</h2>
+            <div class="education-item">
+                <div class="degree">BS Information Technology</div>
+                <div class="university">Arid Agriculture University</div>
+                <div class="education-date">2020 - 2024</div>
+            </div>
+        </section>
 
-    <section class="section">
-        <h2>Education</h2>
-        <div class="education-item">
-            <h3>Arid Agriculture University</h3>
-            <p><strong>BSIT, Computer and Information Sciences and Support Services</strong></p>
-            <p class="date">2020 - 2024</p>
+        <div class="open-to">
+            Open to roles, freelance projects, and consulting opportunities
         </div>
-    </section>
+    </div>
 </body>
 </html>
